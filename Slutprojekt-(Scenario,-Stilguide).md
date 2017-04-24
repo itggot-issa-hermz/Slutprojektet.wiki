@@ -13,7 +13,8 @@ I sidan ser han kategorier med olika produkter han kan köpa. Han trycker på ka
 
 Sidans Layout ska vara en enkel och smidig layout. Den ska ha sina kategorier åt vänster som en toolbar t.ex och produkterna åt höger med bild och pris. Längst upp ska det finnas rubrik med en fin bakgrund med som jag har photoshopat in en rakapparat vid sidan om. Allt detta ska vara i en enda stor container som är formad som en rektangel. Jag hade tänkt att allt utanför containern ska vara vit och inget mer.
 Ungefär något sånt: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout.png)
-Jag hade tänkt att allt utanför containern ska vara vit och inget mer.
+
+För mobilen ska layouten då nästan vara:
 
 ### Produkt visningar
 
