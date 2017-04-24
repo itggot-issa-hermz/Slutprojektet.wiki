@@ -1,11 +1,14 @@
 # Slutprojekt
 
 ## Persona o Scenario
+
+### Persona
+
 ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/32.jpg)
 
 Här har vi Josef! Han är en frisör vid 30 års åldern och som bor inne i stan. Han bor själv i en lägenhet och har jobbat inne i stan i en frisörsalong i ungefär 10 år. Han har sparrat pengar för att själv kunna öppna en egen frisörsalong. Lokalen har han hittat. Den ligger nära där han bor i stan. Han har köpt möbler och andra grejer till frisörsalongen. Det enda som fattas nu är frisör grejerna. Så som saxar, rakapparater, kammar och hårfön. Det har han valt att beställa från en sida han har hittat. För att minska stressen så vill han helst ha en enkel sidan där han snabbt kan beställa några saxar och rakapparater. 
 
-## scenario
+### Scenario
 
 Målet som han vill uppnå är att beställa in nya saxar och rakapparater till sin nya frisörsalong. I sidan ser han kategorier med olika produkter som han kan välja. Han trycker på kategorierna saxar och rakapparater, vilket är det han hade tänkt beställa från den sidan. Han lägger till produkter i sin kundvagn genom att trycka på en knapp som ligger under bilderna. Efter att han har bestämt sig för vilka produkter han ska ha, så går han in i sin kundvagn och väljer att beställa varorna. Efteråt kommer han tillbaka till start sidan och kan antigen fortsätta beställning eller stänga ner hemsidan.
 
