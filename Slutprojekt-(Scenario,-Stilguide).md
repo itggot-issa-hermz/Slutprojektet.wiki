@@ -10,3 +10,4 @@ Här har vi Josef! Han är en frisör vid 30 års åldern och som bor inne i sta
 ### Layout
 
 Sidans Layout ska vara en enkel och smidig layout. Den ska ha sina kategorier åt vänster som en toolbar t.ex och produkterna åt höger med bild och pris. Längst upp ska det finnas rubrik med en fin bakgrund med som jag har photoshopat in en rakapparat vid sidan om. Allt detta ska vara i en enda stor container som är formad som en rektangel.
+Ungefär något sånt: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout.png)
