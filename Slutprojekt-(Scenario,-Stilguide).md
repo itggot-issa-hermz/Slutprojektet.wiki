@@ -27,7 +27,7 @@ För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-h
 
 ### Kategorier 
 
-Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, såsom kontakta oss och kundvagn. Det ska vara länkar där när man har muspekarna över dom ska den ha funktionen hover, som gör att en rektangel kommer fram runt länken med en speciell färg. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas.
+Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, såsom kontakta oss och kundvagn. Det ska vara länkar där när man har muspekarna över dom ska den ha funktionen hover, som gör att en rektangel kommer fram runt länken med en speciell färg. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas. Kategori div:ens bakgrund ska ha en svag mörk grå färg runt om. 
 
 ### Bakgrunder
 
