@@ -18,10 +18,13 @@ Målet som han vill uppnå är att beställa in nya saxar och rakapparater till 
 
 Sidans Layout ska vara en enkel och smidig layout. Den ska ha sina kategorier åt vänster som en toolbar t.ex och produkterna åt höger med bild och pris. Längst upp ska det finnas rubrik med en fin bakgrund med som jag har photoshopat in en rakapparat vid sidan om. Allt detta ska vara i en enda stor container som är formad som en rektangel. Jag hade tänkt att allt utanför containern ska vara vit och inget mer.
 Ungefär något sånt: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout.png)
+Desktop (> 1024 px)
 
 För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-mobil.png)
+iPhone 5/SE - Portrait 640x960 pixlar, 320x480 display-pixlar
 
 För Ipaden ska layouten se ut såhär: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-ipad.png)
+iPad Mini 4 - Landscape - 2048x1536 pixlar, 1024x768 display-pixlar
 
 ### Produkt visningar
 
