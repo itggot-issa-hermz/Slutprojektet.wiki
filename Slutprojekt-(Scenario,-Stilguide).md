@@ -21,6 +21,8 @@ Ungefär något sånt: ![](https://github.com/itggot-issa-hermz/Slutprojektet/bl
 
 För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-mobil.png)
 
+För Ipaden ska layouten se ut såhär: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-ipad.png)
+
 ### Produkt visningar
 
 Åt höger i containern ska det då vara bilder på produkterna som säljs och pris under bilderna med en knapp där du kan lägga till produkten i kundvagnen. När du har lagt in en produkt eller fler produkter i kundvagnen ska du få en notis varje gång du trycker på knappen där du lägger till produkten. Bilderna ska vara formade som kvadrater och en rektangel under bilderna där priset och knappen för att lägga till produkten står. På mobilen då så ska produkterna åt höger vara i column, där varje produkt visas. På mobilen ska allt självklart vara mindre men med samma layout.
