@@ -10,3 +10,15 @@ problem med verktyg i photoshop
 
 Vad är nästa delmål?
 börja med css kod.
+
+Datum 2017-05-05
+
+Jag har skrivit in lite css kod!
+Hade problem med att lägga in mina bilder.
+nästa mål är att göra kundvagn sidan.
+
+Datum 2017-05-08
+
+Jag har lagt in mina produkt bilder och min bakgrund på toppen.
+Hade problem med att fixa bilderna till rätt storlek.
+Jobba med java script koden till kundvagnen.
