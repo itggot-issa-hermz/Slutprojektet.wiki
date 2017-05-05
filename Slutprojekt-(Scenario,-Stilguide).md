@@ -40,7 +40,7 @@ Som sagt allt utanför container ska vara vitt. De grejerna som ska ha bakgrunde
 
 ### Knappar Borders 
 
-Man ska ha en knapp på sidan som ska leda dig till kundvagnen och det allt. Det ska stå kundvagn med en bold weight i texten. Borders har jag valt att använda mycket utav på denna sidan för att det ska se organiserat och fint ut. Koden för borders ska va solid grey 1px.
+Man ska ha en knapp på sidan som ska leda dig till kundvagnen och det allt. Det ska stå kundvagn med en bold weight i texten. Man ska även ha knappar under produkt bilderna där det står att man kan lägga till den i kundvagnen med samma typ av text fast knapparna ska vara mindre än "kundvagn" knappen. Borders har jag valt att använda mycket utav på denna sidan för att det ska se organiserat och fint ut. Koden för borders ska va solid grey 1px.
 
 ### Färger Bilder
 
