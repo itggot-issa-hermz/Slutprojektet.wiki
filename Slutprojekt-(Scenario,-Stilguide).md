@@ -36,4 +36,12 @@ Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, s
 
 ### Bakgrunder
 
-Som sagt allt utanför container ska vara vitt. De grejerna som ska ha bakgrunder är då produktbilderna som visas, bakgrunden ska vara vit. Vid toppen bakom rubriken ska det också finnas en bakgrund. Förutom bakom titeln "Kategori" då den ska ha en mörk grå färg runt om.
+Som sagt allt utanför container ska vara vitt. De grejerna som ska ha bakgrunder är då produktbilderna som visas, bakgrunden ska vara vit. Vid toppen bakom rubriken ska det också finnas en bakgrund, den ska ha en frisör tema och en "barber pole" åt höger om den. Bakom titeln "Kategori" då den ska ha en mörk grå färg runt om.
+
+### Knappar Borders 
+
+Man ska ha en knapp på sidan som ska leda dig till kundvagnen och det allt. Det ska stå kundvagn med en bold weight i texten. Borders har jag valt att använda mycket utav på denna sidan för att det ska se organiserat och fint ut. Koden för borders ska va solid grey 1px.
+
+### Färger Bilder
+
+Färger är det inte så mycket utav i min sida, förutom bakom titeln kategori där har jag en grå bakgrund och alla borders jag använt mig utav är också gråa. Bilderna på produkterna har en width på 170px och en höjd på 140px, för att alla bilderna ska få plats så bra som möjligt.
