@@ -20,3 +20,8 @@ nästa mål är att göra kundvagn sidan.
 Jag har lagt in mina produkt bilder och min bakgrund på toppen.
 Hade problem med att fixa bilderna till rätt storlek.
 Jobba med java script koden till kundvagnen.
+
+### Datum 2017-05-12
+Jag har gjort klart kundvagnsidan.
+Hade lite problem med att skriva Javascript.
+Ska jag jobba med mobil sidan.
