@@ -45,3 +45,7 @@ Man ska ha en knapp på sidan som ska leda dig till kundvagnen och det allt. Det
 ### Färger Bilder
 
 Färger är det inte så mycket utav i min sida, förutom bakom titeln kategori där har jag en grå bakgrund och alla borders jag använt mig utav är också gråa. Bilderna på produkterna har en width på 170px och en höjd på 140px, för att alla bilderna ska få plats så bra som möjligt.
+
+## Stilguide (mobil)
+
+Allt ska nästan vara likadan förutom att katergorin ska vara under toppen med "row" och att produkterna visas en och en på mobil layouten.
