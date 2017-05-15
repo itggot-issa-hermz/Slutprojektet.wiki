@@ -23,8 +23,8 @@ Desktop (> 1024 px)
 För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/mobil.png)
 iPhone 5/SE - Portrait 320x568 pixlar
 
-För Ipaden ska layouten se ut såhär: 
-iPad Mini 4 - Landscape - 2048x1536 pixlar, 1024x768 display-pixlar
+För Ipaden ska layouten se ut såhär: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/ipad.png)
+iPad Mini 4 - Landscape - 2048x1536 pixlar
 
 ### Produkt visningar
 
