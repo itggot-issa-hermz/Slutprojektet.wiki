@@ -32,7 +32,7 @@ iPad Mini 4 - Landscape - 2048x1536 pixlar
 
 ### Kategorier 
 
-Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, såsom kontakta oss och kundvagn. Det ska vara länkar som man kan trycka på. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas. Kategori div:ens bakgrund ska ha en svag mörk grå färg runt om. 
+Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, såsom kontakta oss och kundvagn. Det ska vara länkar som man kan trycka på. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas. Kategori div:ens bakgrund ska ha en svag mörk grå färg runt om. Katergorierna ska även vara i en lista under titeln kategori. Den utvalda sidan som t.ex "Rakapparater" ska vara i bold, så man förstår att det är rakapparatens sidan man kollar på. Samma med saxar och de andra kategorierna.
 
 ### Bakgrunder
 
