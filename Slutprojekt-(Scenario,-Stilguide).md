@@ -20,10 +20,10 @@ Sidans Layout ska vara en enkel och smidig layout. Den ska ha sina kategorier å
 Ungefär något sånt: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout.png)
 Desktop (> 1024 px)
 
-För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-mobil.png)
-iPhone 5/SE - Portrait 640x960 pixlar, 320x480 display-pixlar
+För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/mobil.png)
+iPhone 5/SE - Portrait 320x568 pixlar
 
-För Ipaden ska layouten se ut såhär: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/layout-ipad.png)
+För Ipaden ska layouten se ut såhär: 
 iPad Mini 4 - Landscape - 2048x1536 pixlar, 1024x768 display-pixlar
 
 ### Produkt visningar
