@@ -25,3 +25,8 @@ Jobba med java script koden till kundvagnen.
 Jag har gjort klart kundvagnsidan.
 Hade lite problem med att skriva Javascript.
 Ska jag jobba med mobil sidan.
+
+### Datum 2017-05-19
+Jag har gjort klart mobil sidan.
+Hade lite problem med flex wrap.
+Jag ska göra ipad sidan nästa lektion.
