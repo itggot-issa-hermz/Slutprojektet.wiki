@@ -48,4 +48,4 @@ Färger är det inte så mycket utav i min sida, förutom bakom titeln kategori 
 
 ## Stilguide (mobil)
 
-Allt ska nästan vara likadan förutom att katergorin ska vara under toppen med "row" och att produkterna visas en och en på mobil layouten.
+Allt ska nästan vara likadan förutom att katergorin ska vara under toppen med "flex-wrap" och att produkterna visas en och en på mobil layouten.
