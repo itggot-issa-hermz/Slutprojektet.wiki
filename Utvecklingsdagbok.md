@@ -30,3 +30,8 @@ Ska jag jobba med mobil sidan.
 Jag har gjort klart mobil sidan.
 Hade lite problem med flex wrap.
 Jag ska göra ipad sidan nästa lektion.
+
+### Datum 2017-05-29
+Nu är jag äntligen klar med Ipad sidan.
+Jag fixade till kategorin och andra små grejer.
+Nu känner jag mig klar med min sida och kan avsluta arbetet i tid.
