@@ -6,11 +6,11 @@
 
 ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/32.jpg)
 
-Här har vi Josef! Han är en frisör vid 30 års åldern och som bor inne i stan. Han bor själv i en lägenhet och har jobbat inne i stan i en frisörsalong i ungefär 10 år. Han har sparat pengar för att själv kunna öppna en egen frisörsalong. Lokalen har han hittat. Den ligger nära där han bor i stan. Han har köpt möbler och andra grejer till frisörsalongen. Det enda som fattas nu är frisör grejerna. Så som saxar, rakapparater, kammar och hårfön. Han har valt att köpa en rakapparat från en sida som han har valt där det finns bra priser. För att minska stressen så vill han helst ha en enkel sidan där han snabbt kan beställa en rakapparat utan problem. Eftersom det mycket han har att göra nu när han ska öppna den nya frisörsalongen.
+Här har vi Josef! Han är en frisör vid 30 års åldern och som bor inne i stan. Han bor själv i en lägenhet och har jobbat inne i stan i en frisörsalong i ungefär 10 år. Han har sparat pengar för att själv kunna öppna en egen frisörsalong. Lokalen har han hittat. Den ligger nära där han bor i stan. Han har köpt möbler och andra grejer till frisörsalongen också. Det enda som fattas nu är frisör grejerna. Så som saxar, rakapparater, kammar och hårfön. Han har valt att köpa en rakapparat från en sida som han har valt där det finns bra priser. För att minska stressen så vill han helst ha en enkel sidan där han snabbt kan beställa en rakapparat utan problem. Eftersom det mycket han har att göra nu när han ska öppna den nya frisörsalongen.
 
 ### Scenario
 
-Målet som han vill uppnå är att beställa in en ny rakapparat till sin frisörsalong. I sidan ser han kategorier med olika produkter som han kan välja. Han trycker på kategorin rakapparater, vilket är där han hittar vad han vill ha på sidan. Han lägger till produkten i sin kundvagn genom att trycka på en knapp som ligger under bilden. Efter att han har bestämt sig för vilken produkt han ska ha, så går han in i sin kundvagn och väljer att beställa varan. Efteråt kommer han tillbaka till start sidan och kan antigen fortsätta beställning eller stänga ner hemsidan.
+Målet som han vill uppnå är att beställa in en ny rakapparat till sin frisörsalong. I sidan ser han kategorier med olika produkter som han kan välja. Han trycker på kategorin rakapparater, vilket är där han hittar vad han vill ha på sidan. Han lägger till produkten i sin kundvagn genom att trycka på en knapp som ligger under bilden. Efter att han har bestämt sig för vilken produkt han ska ha, så går han in i sin kundvagn och väljer att beställa varan. Efteråt kommer han tillbaka till start sidan och kan antigen fortsätta sin beställning eller stänga ner hemsidan.
 
 ## Stilguide
 
@@ -24,7 +24,7 @@ För mobilen ska layouten då nästan vara: ![](https://github.com/itggot-issa-h
 iPhone 5/SE - Portrait 320x568 pixlar
 
 För Ipaden ska layouten se ut såhär: ![](https://github.com/itggot-issa-hermz/Slutprojektet/blob/master/ipad.png)
-iPad Mini 4 - Landscape - 2048x1536 pixlar
+iPad - Landscape - 2048x1536 pixlar
 
 ### Produkt visningar
 
@@ -32,7 +32,7 @@ iPad Mini 4 - Landscape - 2048x1536 pixlar
 
 ### Kategorier 
 
-Vid den vänstra sidan ska han då ha kategorier och andra länkar till sidan, såsom kontakta oss och kundvagn. Det ska vara länkar som man kan trycka på. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas. Kategori div:ens bakgrund ska ha en svag mörk grå färg runt om. Katergorierna ska även vara i en lista under titeln kategori. Den utvalda sidan som t.ex "Rakapparater" ska vara i bold, så man förstår att det är rakapparatens sidan man kollar på. Samma med saxar och de andra kategorierna.
+Vid den vänstra sidan ska man då ha kategorier och kundvagn. Det ska vara länkar som man kan trycka på. Annars ska varsin produkt såsom saxar och rakapparater ha en egen sida där alla produkter från sidan som säljs ska visas. Kategori div:ens bakgrund ska ha en svag mörk grå färg runt om. Kategorierna ska även vara i en css med flex under titeln kategori. Den utvalda sidan som t.ex "Rakapparater" ska vara i bold, så man förstår att det är rakapparatens sidan man kollar på. Samma med saxar och de andra kategorierna.
 
 ### Bakgrunder
 
@@ -46,6 +46,6 @@ Man ska ha en knapp på sidan som ska leda dig till kundvagnen och det allt. Det
 
 Färger är det inte så mycket utav i min sida, förutom bakom titeln kategori där har jag en grå bakgrund och alla borders jag använt mig utav är också gråa. Bilderna på produkterna har en width på 170px och en höjd på 140px, för att alla bilderna ska få plats så bra som möjligt.
 
-## Stilguide (mobil)
+## Stilguide (mobil, Ipad)
 
-Allt ska nästan vara likadan förutom att katergorin ska vara under toppen med "flex-wrap" och att produkterna visas en och en på mobil layouten.
+Allt ska nästan vara likadan förutom att kategorin ska vara under toppen med "flex-wrap" och att produkterna visas en och en på mobil layouten. Samma gäller Ipadens sida som jag kodat.
